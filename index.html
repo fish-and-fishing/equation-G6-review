@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>六年级：应用题建模（列方程·列比例）</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="app-header">
+      <div class="container header-inner">
+        <div>
+          <h1 class="title">建立方程 · 解方程</h1>
+          <p class="subtitle">六年级分级练习</p>
+        </div>
+        <div class="header-actions">
+          <button id="btn-home" class="btn btn-ghost" type="button">主页</button>
+          <button id="btn-reset" class="btn btn-ghost" type="button">重置记录</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <section id="view-home" class="view">
+        <div class="panel">
+          <h2 class="panel-title">选择级别</h2>
+          <p class="panel-desc">
+            每题都包含“提示”，可以一步步看到建模思路。答案支持整数、小数、分数。
+          </p>
+          <div id="level-grid" class="grid"></div>
+        </div>
+
+        <div class="panel">
+          <h2 class="panel-title">学习目标</h2>
+          <ul class="list">
+            <li>读题找数量关系与按比关系</li>
+            <li>设未知数，把文字转成方程或比例</li>
+            <li>用等式性质/比例性质求解</li>
+            <li>写出答案并解释单位，学会检验</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="view-practice" class="view hidden">
+        <div class="panel">
+          <div class="practice-top">
+            <div>
+              <div class="badge" id="badge-level"></div>
+              <h2 class="panel-title" id="practice-title"></h2>
+              <p class="panel-desc" id="practice-desc"></p>
+            </div>
+            <div class="stats">
+              <div class="stat">
+                <div class="stat-label">已做</div>
+                <div class="stat-value" id="stat-done">0</div>
+              </div>
+              <div class="stat">
+                <div class="stat-label">正确</div>
+                <div class="stat-value" id="stat-correct">0</div>
+              </div>
+              <div class="stat">
+                <div class="stat-label">连续正确</div>
+                <div class="stat-value" id="stat-streak">0</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="problem-head">
+            <div class="problem-index" id="problem-index"></div>
+            <button id="btn-new" class="btn btn-secondary" type="button">换一题</button>
+          </div>
+          <div class="problem" id="problem-text"></div>
+          <div class="answer-row">
+            <label class="answer-label" for="answer-input">你的答案：</label>
+            <input id="answer-input" class="input" inputmode="decimal" autocomplete="off" />
+            <button id="btn-submit" class="btn btn-primary" type="button">提交</button>
+          </div>
+          <div class="actions-row">
+            <button id="btn-hint" class="btn btn-ghost" type="button">提示</button>
+            <button id="btn-show" class="btn btn-ghost" type="button">查看解析</button>
+            <button id="btn-next" class="btn btn-secondary" type="button" disabled>下一题</button>
+          </div>
+          <div id="feedback" class="feedback hidden"></div>
+          <div id="hints" class="hints hidden"></div>
+          <div id="solution" class="solution hidden"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="app-footer">
+      <div class="container footer-inner">
+        <div class="muted">建议：先看提示再提交；做完后再“查看解析”对照步骤。</div>
+      </div>
+    </footer>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
